@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => {
     return {
       server: {
         port: 3000,
-        host: '0.0.0.0',
+        host: 'localhost', // The page contains the API key, so it stays on this computer
       },
       plugins: [react()],
       define: {
